@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Fond : carré arrondi -->
+    <path
+        android:fillColor="#1F6FEB"
+        android:pathData="M4,4h40a4,4 4 0,0 1,4 4v40a4,4 4 0,0 1,-4 4h-40a4,4 4 0,0 1,-4 -4v-40a4,4 4 0,0 1,4 -4z" />
+    <!-- Case à cocher -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,22h6v6h-6z" />
+    <!-- Cocher -->
+    <path
+        android:fillColor="#1F6FEB"
+        android:pathData="M16,26l-3,-3 -1.41,1.41 4.41,4.41 8,-8 -1.41,-1.41z" />
+</vector>

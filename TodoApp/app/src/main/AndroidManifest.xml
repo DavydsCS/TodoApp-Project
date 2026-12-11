@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.todoapp">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TodoApp">
+
+        <!-- Écran 1 : Liste des tâches (point d'entrée) -->
+        <activity
+            android:name=".ui.TaskListActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Écran 2 : Détails d'une tâche -->
+        <activity
+            android:name=".ui.TaskDetailActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.TaskListActivity" />
+
+        <!-- Écran 3 : Ajouter une tâche -->
+        <activity
+            android:name=".ui.AddTaskActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.TaskListActivity" />
+
+    </application>
+
+</manifest>
