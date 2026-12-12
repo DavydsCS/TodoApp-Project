@@ -179,3 +179,10 @@ Projet académique de développement mobile Android (Kotlin + XML). Architecture
 ---
 
 > **Remarque :** ce projet est conçu pour être importé et compilé dans Android Studio. Il ne nécessite aucune installation de base de données ni de bibliothèque externe supplémentaire au-delà des dépendances AndroidX déclarées dans `app/build.gradle.kts`.
+
+## Présentation vidéo
+
+Découvrez les démonstrations de notre application TodoApp :
+
+- [Vidéo de présentation - Davyds](Videos/PartDavyds.mp4)
+- [Vidéo de présentation - Juste](Videos/PartJuste.mp4)
